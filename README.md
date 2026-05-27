@@ -25,7 +25,7 @@ Username:
 neo4j
 
 Password:
-super_secure_password
+password123
 
 ## Arresto
 
